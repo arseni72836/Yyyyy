@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WoT Mobile Hub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #121212;
+    color: #ffffff;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: #1e1e1e;
+    border-bottom: 2px solid #e74c3c;
+}
+
+h1 {
+    color: #e74c3c;
+    font-size: 2.2rem;
+}
+
+.subtitle {
+    color: #f39c12;
+    margin-top: 5px;
+}
+
+.container {
+    padding: 15px;
+}
+
+.card {
+    background: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 1px solid #333;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-title {
+    color: #f39c12;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    color: #ccc;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: block;
+    text-align: center;
+    background: #e74c3c;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.like-btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    background: #2c2c2c;
+    border: none;
+    border-radius: 8px;
+    color: #e74c3c;
+    font-size: 18px;
+}
+
+.like-btn.active {
+    color: #f1c40f;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>WoT Mobile Hub</h1>
+    <p class="subtitle">Версия для телефона</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://i.imgur.com/5ZQ0YQk.jpg" alt="Tank">
+        <div class="card-content">
+            <h3 class="card-title">Эпичный бой</h3>
+            <p class="card-text">Лучшие моменты World of Tanks — удобно с телефона.</p>
+            <a href="#" class="btn">Смотреть</a>
+            <button class="like-btn" onclick="likeCard(this)">❤️ Лайк</button>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 WoT Mobile Hub
+</footer>
+
+<script>
+function likeCard(btn) {
+    btn.classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
